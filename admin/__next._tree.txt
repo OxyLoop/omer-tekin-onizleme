@@ -1,0 +1,9 @@
+:HL["/omer-tekin-onizleme/_next/static/chunks/16e9v25qu9s3o.css","style"]
+:HL["/omer-tekin-onizleme/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/omer-tekin-onizleme/_next/static/chunks/0rok9dp_543uj.css","style"]
+:HL["/omer-tekin-onizleme/_next/static/chunks/1bwcc8oh02mrf.css","style"]
+:HL["/omer-tekin-onizleme/_next/static/chunks/0-qjf3jkqxs_c.css","style"]
+:HL["/omer-tekin-onizleme/_next/static/chunks/2x2b70kcc-7zs.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"admin","h":64,"c":"$Q2"}]]
+0:{"b":"IoBGsBHIl5t1vGUYCRmPZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
